@@ -3,7 +3,12 @@
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="{{ site.palette.blue-dark }}" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="{{ site.palette.blue-light }}" media="(prefers-color-scheme: dark)">
-    {% seo %}
+    {%- capture seo_tags %}{% seo %}{% endcapture %}
+    {{ seo_tags | split: '<script type="application/ld+json">' | first }}
+    {%- if page.url == "/" %}
+    {%- include json-ld.html %}
+    <link rel="alternate" type="text/markdown" href="{{ '/index.html.md' | relative_url }}">
+    {%- endif %}
     <link rel="author" href="{{ '/humans.txt' | relative_url }}">
     <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
     <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">

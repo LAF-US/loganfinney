@@ -1,0 +1,31 @@
+{%- assign cv = site.data.cv.cv -%}
+{%- assign awards = "" | split: "" -%}
+{%- for award in cv.sections["Honors and Awards"] -%}
+  {%- unless award.name contains "Nomination" -%}
+    {%- assign label = award.name -%}
+    {%- if award.summary -%}{%- unless award.name contains award.summary -%}{%- assign label = label | append: ", " | append: award.summary -%}{%- endunless -%}{%- endif -%}
+    {%- assign awards = awards | push: label -%}
+  {%- endunless -%}
+{%- endfor %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": {{ page.url | absolute_url | jsonify }},
+        "mainEntity": {
+          "@type": "Person",
+          "@id": {{ '/#person' | absolute_url | jsonify }},
+          "name": {{ cv.name | jsonify }},
+          "url": {{ cv.website | jsonify }},
+          "jobTitle": {{ cv.headline | jsonify }},
+          "description": {{ site.description | jsonify }},
+          "image": {{ cv.photo | absolute_url | jsonify }},
+          "homeLocation": { "@type": "Place", "name": {{ cv.location | jsonify }} },
+          "alumniOf": [{% for school in cv.sections.education %}
+            { "@type": "EducationalOrganization", "name": {{ school.institution | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}
+          ],
+          "award": {{ awards | jsonify }},
+          "sameAs": {{ site.social.links | jsonify }}
+        }
+      }
+    </script>
