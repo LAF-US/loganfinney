@@ -187,7 +187,7 @@ cv:
         highlights:
           - cumulative 3.64 GPA
           - University Honors Program
-          - "Dean's List (2016-2019)"
+          - "Dean's List (2016–2019)"
           - minor in French
       - institution: Sandpoint High School
         area: Idaho High School Diploma
@@ -230,7 +230,7 @@ cv:
           - 'Silver · General – Interview & Talk Show · Dialogue “[Author David Grann](https://video.idahoptv.org/video/author-david-grann-xx8ajp/)” · associate producer'
           - 'Bronze · General – Video Podcast · Science Trek: The Podcast “[Rabbits](https://www.youtube.com/watch?v=yS8te-9vyvI)” · editor'
       - name: 58th WorldFest Awards
-        date: '2025-05-02'
+        date: 2025-05
         summary: WorldFest-Houston International Film Festival
         highlights:
           - 'Gold · Talk Show · Dialogue “[Author David Grann](https://video.idahoptv.org/video/author-david-grann-xx8ajp/)” · associate producer'
@@ -263,13 +263,13 @@ cv:
         date: '2024-05-04'
         summary: Idaho Press Club
         highlights:
-          - '1st · Government / Political – TV · Idaho Reports “[What’s Driving Greater Idaho?](https://video.idahoptv.org/video/whats-driving-greater-idaho-dec-1-2023-rxyr1o/)”'
+          - '1st · Government / Political – TV · Idaho Reports “[Greater Idaho / Move Oregon’s Border](https://www.youtube.com/watch?v=OUqc44fMkh8)”'
           - '1st · Public Affairs Program – TV – Studio · Dialogue “[Journalist Andrea Elliott](https://video.idahoptv.org/video/journalist-andrea-elliott-omtkqe/)” · associate producer'
           - '1st · Best Blog · [Idaho Reports](https://blog.idahoreports.idahoptv.org/)'
           - '2nd · Best Audience Engagement · [Science Trek: The Podcast](https://sciencetrek.libsyn.com/)'
           - '3rd · Public Affairs Program – TV – Studio · Idaho Reports “[Idaho Reports Special: Remembering Phil Batt](https://video.idahoptv.org/video/idaho-reports-remembering-phil-batt-epokxz/)” · producer'
       - name: 57th WorldFest Awards
-        date: '2024-04-19'
+        date: 2024-04
         summary: WorldFest-Houston International Film Festival
         highlights:
           - 'Gold · Public Affairs Programs · Idaho Reports “[Idaho Reports Special: Remembering Phil Batt](https://video.idahoptv.org/video/idaho-reports-remembering-phil-batt-epokxz/)” · producer'
@@ -460,14 +460,14 @@ cv:
         start_date: '2019-04-01'
         end_date: 2020
         summary: alumni relations officer
-      - name: '[Vandal Marching Band](https://www.uidaho.edu/student-life/get-involved/vandal-marching-band)'
-        start_date: 2016
-        end_date: 2020
-        summary: section leader
       - name: '[Phi Mu Alpha Sinfonia](https://www.sinfonia.org/)'
         start_date: '2017-08-27'
         end_date: '2019-04-01'
         summary: treasurer
+      - name: '[Vandal Marching Band](https://www.uidaho.edu/student-life/get-involved/vandal-marching-band)'
+        start_date: 2016
+        end_date: 2020
+        summary: section leader
       - name: '[Gem Boys State](https://idaho.legion.org/idaho/boysstate)'
         date: 2015-06
         summary: Supreme Court chief justice
