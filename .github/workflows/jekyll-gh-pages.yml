@@ -74,16 +74,28 @@ jobs:
           rendercv render cv.yaml --overlay rendercv_output/pdf.yaml --pdf-path cv.pdf --dont-generate-markdown --dont-generate-html --dont-generate-png --dont-generate-svg
       # RenderCV's own HTML, the CV inside its <article class="markdown-body">,
       # unchanged, for index.html to include. raw keeps Jekyll from reading the
-      # CV's text as template code. If RenderCV's HTML has no such article,
-      # this stops, rather than publish the site without its CV
+      # CV's text as template code. If RenderCV's HTML has no such article, or
+      # nothing inside it, this stops, rather than publish the site without its CV
       - name: Put the CV on the home page
         run: |
           grep -q '<article class="markdown-body">' rendercv_output/cv.html
           { echo '{% raw %}'; sed -n '/<article class="markdown-body">/,/<\/article>/p' rendercv_output/cv.html | sed '1d;$d'; echo '{% endraw %}'; } > _includes/rendercv.html
+          grep -q '<h1' _includes/rendercv.html
+      # Every photo in images/hero/ needs its caption and description in
+      # hero.js's HERO_PHOTOS, and every entry there needs its photo
+      - name: Check each hero photo has its entry in hero.js
+        run: |
+          diff <(ls images/hero | sort) <(grep -oE "^    '[^']+': \{" hero.js | sed -E "s/^ +'([^']+)'.*/\1/" | sort)
       - name: Build the site (Jekyll)
         run: bundle exec jekyll build
         env:
           JEKYLL_ENV: production
+      # The home page carries one block of structured data, json-ld.html's,
+      # with jekyll-seo-tag's taken out (head.html); the 404 page carries none
+      - name: Check the structured data
+        run: |
+          test "$(grep -o 'application/ld+json' _site/index.html | wc -l)" -eq 1
+          test "$(grep -o 'application/ld+json' _site/404.html | wc -l)" -eq 0
       # Every link, image and script on the site's own pages, and each page's
       # link-preview image, must exist in the built site. Addresses on the
       # site's own domain are checked as files here; links to other sites

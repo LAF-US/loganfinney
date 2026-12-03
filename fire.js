@@ -123,7 +123,7 @@ function firePalette() {
 function initFooterFire() {
     const canvas = document.querySelector('footer canvas');
     const footer = canvas && canvas.closest('footer');
-    if (!footer || !('IntersectionObserver' in window)) {
+    if (!footer || !('IntersectionObserver' in window) || !('ResizeObserver' in window)) {
         return;
     }
 
@@ -222,11 +222,12 @@ function initFooterFire() {
     let shownPalette = null;
     function step() {
         const palette = firePalette();
-        if (palette !== shownPalette) {
+        const colors = palette.join();
+        if (colors !== shownPalette) {
             if (shownPalette !== null) {
                 light();
             }
-            shownPalette = palette;
+            shownPalette = colors;
         }
         spread();
         draw(palette);
