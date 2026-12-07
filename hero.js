@@ -11,8 +11,8 @@ const HERO_IMAGES = [
 
 // Each photo's caption (the place) and its description for people who can't
 // see it (alt), by file name. The caption follows the photo, so the
-// description leaves the place out. The build stops if a photo in
-// images/hero/ has no entry here, or an entry has no photo
+// description leaves the place out. A photo with no entry here shows with
+// a blank caption and an empty alt
 const HERO_PHOTOS = {
     'priest-lake.jpg': {
         caption: 'Priest Lake',

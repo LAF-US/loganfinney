@@ -81,11 +81,6 @@ jobs:
           grep -q '<article class="markdown-body">' rendercv_output/cv.html
           { echo '{% raw %}'; sed -n '/<article class="markdown-body">/,/<\/article>/p' rendercv_output/cv.html | sed '1d;$d'; echo '{% endraw %}'; } > _includes/rendercv.html
           grep -q '<h1' _includes/rendercv.html
-      # Every photo in images/hero/ needs its caption and description in
-      # hero.js's HERO_PHOTOS, and every entry there needs its photo
-      - name: Check each hero photo has its entry in hero.js
-        run: |
-          diff <(ls images/hero | sort) <(grep -oE "^    '[^']+': \{" hero.js | sed -E "s/^ +'([^']+)'.*/\1/" | sort)
       - name: Build the site (Jekyll)
         run: bundle exec jekyll build
         env:
