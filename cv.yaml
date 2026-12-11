@@ -102,7 +102,7 @@ cv:
     # description in _config.yml
     Summary:
       - Logan Finney is an award-winning political reporter who covers civics, elections, and government. He grew up hunting, hiking, and skiing in the Idaho Panhandle mountains and remains forever fascinated by the people, history, and culture of his home state.
-    experience:
+    Experience:
       - company: '[FāVS News](https://favs.news/)'
         position: reporter and photographer
         start_date: 2026-01
@@ -145,13 +145,6 @@ cv:
         date: 2020-07
         highlights:
           - 'COVID-19 school district reopening plans in Owyhee County, Idaho'
-      - company: '[McClure Center for Public Policy Research](https://www.uidaho.edu/mcclure-center)'
-        position: legislative reporter
-        start_date: 2020-01
-        end_date: 2020-04
-        highlights:
-          - 'Idaho Public Radio State Capitol Bureau · [stories](https://idahopublicradio.wordpress.com/?s=logan%20finney), [video](https://www.youtube.com/watch?v=bfBn5fl0GL4)'
-          - 'printed in the Bonner County Daily Bee, Coeur d’Alene Press, Idaho County Free Press, Owyhee Avalanche, Power County Press, and Aberdeen Times'
       - company: '[The Argonaut](https://www.uiargonaut.com/)'
         position: staff member
         start_date: 2018-01
@@ -164,46 +157,74 @@ cv:
         end_date: 2020-01
         highlights:
           - 'videographer · [videos](https://www.youtube.com/playlist?list=PLaXjVGiQcSQW0wc2e6YUeLZsxsmPMopas)'
-      - company: '[The Cedar Post](https://shscedarpost.com/)'
-        position: multimedia editor
-        start_date: 2015
-        end_date: 2016
-        highlights:
-          - 'daily video announcements and video team · [archive](https://shscedarpost.com/staff_name/logan-finney/)'
 
-    education:
-      - institution: Poynter Institute & Corporation for Public Broadcasting
-        area: Digital Transformation Program
-        start_date: 2022-07
-        end_date: 2023-05
-        summary: professional development and digital initiatives with PBS & NPR member stations
-      - institution: University of Idaho
-        area: Broadcasting & Digital Media
-        degree: BS
-        start_date: 2016-08
-        end_date: 2020-05
-        location: Moscow, Idaho
-        summary: School of Journalism and Mass Media
-        highlights:
-          - cumulative 3.64 GPA
-          - University Honors Program
-          - "Dean's List (2016–2019)"
-          - minor in French
-      - institution: Sandpoint High School
-        area: Idaho High School Diploma
-        start_date: 2012-09
-        end_date: 2016-06
-        location: Sandpoint, Idaho
-        highlights:
-          - cumulative 4.0+ GPA
-          - ranked third in class
+    Publications:
+      - title: Articles
+        entries:
+          - title: Idaho Grant Recipients Scrambling for Clarity after Federal Freeze
+            authors:
+              - Logan Finney
+              - Melissa Davlin
+            journal: Idaho Reports
+            date: '2025-01-28'
+            url: https://blog.idahoreports.idahoptv.org/2025/01/28/idaho-grant-recipients-scrambling-for-clarity-after-federal-freeze/
+          - title: How Does Idaho Get Unofficial Election Results Out So Quickly?
+            authors:
+              - Logan Finney
+            journal: Idaho Reports
+            date: '2022-11-16'
+            url: https://blog.idahoreports.idahoptv.org/2022/11/16/how-does-idaho-get-unofficial-election-results-out-so-quickly/
+          - title: Special Session Tax Bill Passed into Law
+            authors:
+              - Logan Finney
+            journal: Idaho Reports
+            date: '2022-09-01'
+            url: https://blog.idahoreports.idahoptv.org/2022/09/01/special-session-tax-bill-passed-into-law/
+          - title: Changing snow and rain patterns challenge Idaho farmers and water managers
+            authors:
+              - Logan Finney
+            journal: Project FARE
+            date: 2022-07
+            url: https://web.archive.org/web/20230816194454/https://www.projectfare.org/farmstories/snow-rain-patterns-water-agriculture
+          - title: Idaho Democrats Prepare for General Election and Beyond
+            authors:
+              - Logan Finney
+            journal: Idaho Reports
+            date: '2022-06-23'
+            url: https://blog.idahoreports.idahoptv.org/2022/06/23/idaho-democrats-prepare-for-general-election-and-beyond/
+          - title: Arguments Approved for and against Measure to Let Legislature Call Itself into Session
+            authors:
+              - Logan Finney
+            journal: Idaho Reports
+            date: '2022-06-16'
+            url: https://blog.idahoreports.idahoptv.org/2022/06/16/arguments-approved-for-and-against-measure-to-let-legislature-call-itself-into-session/
+          - title: Senate Moving Methodically on COVID Legislation
+            authors:
+              - Logan Finney
+            journal: Idaho Reports
+            date: '2021-11-16'
+            url: https://blog.idahoreports.idahoptv.org/2021/11/16/senate-moving-methodically-on-covid-legislation/
+      - title: Bylines
+        entries:
+          - name: McClure legislative internship reporting
+            summary: 'the Bonner County Daily Bee, Coeur d’Alene Press, Idaho County Free Press, Owyhee Avalanche, Power County Press, and Aberdeen Times'
 
-    Honors and Awards:
-      - name: 2026 Mid-Career Scholarship
-        date: 2026-05
-        summary: Idaho Press Club
-        highlights:
-          - NLGJA 2026 National Convention
+    Media:
+      - name: 'Idaho Matters · [Reporter Roundtable](https://www.boisestatepublicradio.org/show/idaho-matters/2026-04-03/reporter-roundtable-idaho-legislature-hunting)'
+        start_date: 2023-04
+        end_date: 2026-04
+        summary: Boise State Public Radio · panelist
+      - name: '[Candidates for Idaho Superintendent of Public Instruction debate live on KTVB](https://www.youtube.com/watch?v=vr8nKjKmd8E)'
+        date: '2022-10-25'
+        summary: KTVB · debate panelist
+      - name: '[Republican candidates for Idaho superintendent](https://www.youtube.com/watch?v=ThwjlA3APdQ)'
+        date: '2022-04-26'
+        summary: KTVB · debate panelist
+      - name: '[Viewpoint](https://www.ktvb.com/article/news/local/viewpoint/viewpoint-breaking-down-idaho-superintendent-of-public-instruction-debate-critchfield-durst-ybarra/277-8ed457e0-2575-4f97-bd8f-6826577735ee)'
+        date: 2022-05
+        summary: KTVB · debate analyst
+
+    Recognition:
       - name: Best of 2025 Awards
         date: '2026-05-02'
         summary: Idaho Press Club
@@ -218,11 +239,6 @@ cv:
         highlights:
           - 'Bronze · Talk Shows · Dialogue “[Conversations from the Sun Valley Writers’ Conference: Author Margaret Atwood](https://video.idahoptv.org/video/author-margaret-atwood-m9nw4m/)” · associate producer'
           - 'Bronze · Public Affairs Program · Idaho Reports “[What Gets the Axe?](https://video.idahoptv.org/video/what-gets-the-axe-february-21-2025-muv78g/)”'
-      - name: Scholarships+
-        date: 2026-04
-        summary: OpenNews
-        highlights:
-          - NLGJA 2026 National Convention
       - name: 46th Annual Telly Awards
         date: '2025-05-20'
         summary: Telly Awards
@@ -346,136 +362,110 @@ cv:
         summary: KINO Short Film Festival
         highlights:
           - '2nd · student · [Personal Day](https://www.youtube.com/watch?v=zFi0sYGJ22U) · art director, casting director, cinematographer, director, editor, locations, producer, production manager, script, set decorator, audio, writer'
-      - name: Spring 2016 National Student Media Contests
-        date: '2016-04-18'
-        summary: Journalism Education Association
-        highlights:
-          - Honorable Mention · Video Package Editing
-      - name: Spring 2016 Best of Show
-        date: '2016-04-16'
-        summary: National Scholastic Press Association
-        highlights:
-          - '3rd · Newspaper Broadsheet 16 or Fewer Pages · [The Cedar Post](https://shscedarpost.com/)'
-      - name: Honors Presidential Scholar
-        date: 2016-03
-        summary: University of Idaho Honors Program
-        highlights:
-          - one of 12 chosen from 300 students admitted to the Honors Program for fall 2016
 
-    Publications:
-      - title: Idaho Grant Recipients Scrambling for Clarity after Federal Freeze
-        authors:
-          - Logan Finney
-          - Melissa Davlin
-        journal: Idaho Reports
-        date: '2025-01-28'
-        url: https://blog.idahoreports.idahoptv.org/2025/01/28/idaho-grant-recipients-scrambling-for-clarity-after-federal-freeze/
-      - title: How Does Idaho Get Unofficial Election Results Out So Quickly?
-        authors:
-          - Logan Finney
-        journal: Idaho Reports
-        date: '2022-11-16'
-        url: https://blog.idahoreports.idahoptv.org/2022/11/16/how-does-idaho-get-unofficial-election-results-out-so-quickly/
-      - title: Special Session Tax Bill Passed into Law
-        authors:
-          - Logan Finney
-        journal: Idaho Reports
-        date: '2022-09-01'
-        url: https://blog.idahoreports.idahoptv.org/2022/09/01/special-session-tax-bill-passed-into-law/
-      - title: Changing snow and rain patterns challenge Idaho farmers and water managers
-        authors:
-          - Logan Finney
-        journal: Project FARE
-        date: 2022-07
-        url: https://web.archive.org/web/20230816194454/https://www.projectfare.org/farmstories/snow-rain-patterns-water-agriculture
-      - title: Idaho Democrats Prepare for General Election and Beyond
-        authors:
-          - Logan Finney
-        journal: Idaho Reports
-        date: '2022-06-23'
-        url: https://blog.idahoreports.idahoptv.org/2022/06/23/idaho-democrats-prepare-for-general-election-and-beyond/
-      - title: Arguments Approved for and against Measure to Let Legislature Call Itself into Session
-        authors:
-          - Logan Finney
-        journal: Idaho Reports
-        date: '2022-06-16'
-        url: https://blog.idahoreports.idahoptv.org/2022/06/16/arguments-approved-for-and-against-measure-to-let-legislature-call-itself-into-session/
-      - title: Senate Moving Methodically on COVID Legislation
-        authors:
-          - Logan Finney
-        journal: Idaho Reports
-        date: '2021-11-16'
-        url: https://blog.idahoreports.idahoptv.org/2021/11/16/senate-moving-methodically-on-covid-legislation/
-
-    Media Appearances:
-      - name: 'Idaho Matters · [Reporter Roundtable](https://www.boisestatepublicradio.org/show/idaho-matters/2026-04-03/reporter-roundtable-idaho-legislature-hunting)'
-        start_date: 2023-04
-        end_date: 2026-04
-        summary: Boise State Public Radio · panelist
-      - name: '[Candidates for Idaho Superintendent of Public Instruction debate live on KTVB](https://www.youtube.com/watch?v=vr8nKjKmd8E)'
-        date: '2022-10-25'
-        summary: KTVB · debate panelist
-      - name: '[Republican candidates for Idaho superintendent](https://www.youtube.com/watch?v=ThwjlA3APdQ)'
-        date: '2022-04-26'
-        summary: KTVB · debate panelist
-      - name: '[Viewpoint](https://www.ktvb.com/article/news/local/viewpoint/viewpoint-breaking-down-idaho-superintendent-of-public-instruction-debate-critchfield-durst-ybarra/277-8ed457e0-2575-4f97-bd8f-6826577735ee)'
-        date: 2022-05
-        summary: KTVB · debate analyst
-
-    Professional Memberships:
-      - name: '[Documentary Producers Alliance](https://www.docproducers.org/)'
-        start_date: 2025
-        end_date: present
-      - name: '[Archival Producers Alliance](https://www.archivalproducersalliance.com/)'
-        start_date: 2025
-        end_date: present
-      - name: '[NLGJA: The Association of LGBTQ+ Journalists](https://www.nlgja.org/)'
-        start_date: 2022-12
-        end_date: present
-      - name: '[Northwest Chapter of the National Academy of Television Arts and Sciences](https://natasnw.org/)'
-        start_date: 2022
-        end_date: present
-      - name: '[Investigative Reporters & Editors](https://www.ire.org/)'
-        start_date: 2021
-        end_date: present
-      - name: '[Idaho Press Club](https://idahopressclub.org/)'
-        start_date: 2020
-        end_date: present
-      - name: '[Capitol Correspondents Association](https://idahopressclub.org/capitol-correspondents-association/)'
-        start_date: 2020
-        end_date: present
-      - name: '[Society of Professional Journalists](https://www.spj.org/)'
-        start_date: 2020
-        end_date: present
-      - name: '[Freelance Journalists Union](https://freelancejournalistsunion.org/)'
-        start_date: 2020
-        end_date: present
-
-    Service and Leadership:
-      - name: '[Capitol Correspondents Association](https://idahopressclub.org/capitol-correspondents-association/)'
-        start_date: '2023-01-17'
-        end_date: present
-        summary: standing committee member
-      - name: '[Phi Mu Alpha Sinfonia](https://www.sinfonia.org/)'
-        start_date: '2019-04-01'
-        end_date: 2020
-        summary: alumni relations officer
-      - name: '[Phi Mu Alpha Sinfonia](https://www.sinfonia.org/)'
-        start_date: '2017-08-27'
-        end_date: '2019-04-01'
-        summary: treasurer
-      - name: '[Vandal Marching Band](https://www.uidaho.edu/student-life/get-involved/vandal-marching-band)'
-        start_date: 2016
-        end_date: 2020
-        summary: section leader
-      - name: '[Gem Boys State](https://idaho.legion.org/idaho/boysstate)'
-        date: 2015-06
-        summary: Supreme Court chief justice
+    Education:
+      - title: Professional training
+        entries:
+          - institution: Poynter Institute & Corporation for Public Broadcasting
+            area: Digital Transformation Program
+            start_date: 2022-07
+            end_date: 2023-05
+            summary: professional development and digital initiatives with PBS & NPR member stations
+      - title: University of Idaho
+        entries:
+          - title: Degree
+            entries:
+              - institution: University of Idaho
+                area: Broadcasting & Digital Media
+                degree: BS
+                start_date: 2016-08
+                end_date: 2020-05
+                location: Moscow, Idaho
+                summary: School of Journalism and Mass Media
+                highlights:
+                  - cumulative 3.64 GPA
+                  - University Honors Program
+                  - "Dean's List (2016–2019)"
+                  - minor in French
+          - title: Internship
+            entries:
+              - company: '[McClure Center for Public Policy Research](https://www.uidaho.edu/mcclure-center)'
+                position: legislative reporter
+                start_date: 2020-01
+                end_date: 2020-04
+                highlights:
+                  - 'Idaho Public Radio State Capitol Bureau · [stories](https://idahopublicradio.wordpress.com/?s=logan%20finney), [video](https://www.youtube.com/watch?v=bfBn5fl0GL4)'
+          - title: Honors
+            entries:
+              - name: Honors Presidential Scholar
+                date: 2016-03
+                summary: University of Idaho Honors Program
+                highlights:
+                  - one of 12 chosen from 300 students admitted to the Honors Program for fall 2016
+          - title: Leadership
+            entries:
+              - name: '[Phi Mu Alpha Sinfonia](https://www.sinfonia.org/)'
+                start_date: '2019-04-01'
+                end_date: 2020
+                summary: alumni relations officer
+              - name: '[Phi Mu Alpha Sinfonia](https://www.sinfonia.org/)'
+                start_date: '2017-08-27'
+                end_date: '2019-04-01'
+                summary: treasurer
+              - name: '[Vandal Marching Band](https://www.uidaho.edu/student-life/get-involved/vandal-marching-band)'
+                start_date: 2016
+                end_date: 2020
+                summary: section leader
+      - title: Sandpoint High School
+        entries:
+          - title: Diploma
+            entries:
+              - institution: Sandpoint High School
+                area: Idaho High School Diploma
+                start_date: 2012-09
+                end_date: 2016-06
+                location: Sandpoint, Idaho
+                highlights:
+                  - cumulative 4.0+ GPA
+                  - ranked third in class
+          - title: Journalism
+            entries:
+              - company: '[The Cedar Post](https://shscedarpost.com/)'
+                position: multimedia editor
+                start_date: 2015
+                end_date: 2016
+                highlights:
+                  - 'daily video announcements and video team · [archive](https://shscedarpost.com/staff_name/logan-finney/)'
+          - title: Awards
+            entries:
+              - name: Spring 2016 National Student Media Contests
+                date: '2016-04-18'
+                summary: Journalism Education Association
+                highlights:
+                  - Honorable Mention · Video Package Editing
+              - name: Spring 2016 Best of Show
+                date: '2016-04-16'
+                summary: National Scholastic Press Association
+                highlights:
+                  - '3rd · Newspaper Broadsheet 16 or Fewer Pages · [The Cedar Post](https://shscedarpost.com/)'
+          - title: Activities
+            entries:
+              - name: '[Gem Boys State](https://idaho.legion.org/idaho/boysstate)'
+                date: 2015-06
+                summary: Supreme Court chief justice
+          - title: Conference
+            entries:
+              - name: Spring 2016 National High School Journalism Convention
+                date: 2016-04
+                summary: Journalism Education Association & National Scholastic Press Association
 
     Conferences:
       - name: NLGJA 2026 National Convention
         date: 2026-09
         summary: 'NLGJA: The Association of LGBTQ+ Journalists'
+        highlights:
+          - 2026 Mid-Career Scholarship · Idaho Press Club (May 2026)
+          - Scholarships+ · OpenNews (April 2026)
       - name: NICAR 2025
         date: 2025
         summary: Investigative Reporters & Editors
@@ -502,9 +492,43 @@ cv:
         summary: Associated Taxpayers of Idaho
       - name: '[Idaho Environmental Forum](https://www.idahoenvironmentalforum.org/)'
         date: 2020
-      - name: Spring 2016 National High School Journalism Convention
-        date: 2016-04
-        summary: Journalism Education Association & National Scholastic Press Association
+
+    Affiliations:
+      - title: Memberships
+        entries:
+          - name: '[Documentary Producers Alliance](https://www.docproducers.org/)'
+            start_date: 2025
+            end_date: present
+          - name: '[Archival Producers Alliance](https://www.archivalproducersalliance.com/)'
+            start_date: 2025
+            end_date: present
+          - name: '[NLGJA: The Association of LGBTQ+ Journalists](https://www.nlgja.org/)'
+            start_date: 2022-12
+            end_date: present
+          - name: '[Northwest Chapter of the National Academy of Television Arts and Sciences](https://natasnw.org/)'
+            start_date: 2022
+            end_date: present
+          - name: '[Investigative Reporters & Editors](https://www.ire.org/)'
+            start_date: 2021
+            end_date: present
+          - name: '[Idaho Press Club](https://idahopressclub.org/)'
+            start_date: 2020
+            end_date: present
+          - name: '[Capitol Correspondents Association](https://idahopressclub.org/capitol-correspondents-association/)'
+            start_date: 2020
+            end_date: present
+          - name: '[Society of Professional Journalists](https://www.spj.org/)'
+            start_date: 2020
+            end_date: present
+          - name: '[Freelance Journalists Union](https://freelancejournalistsunion.org/)'
+            start_date: 2020
+            end_date: present
+      - title: Service
+        entries:
+          - name: '[Capitol Correspondents Association](https://idahopressclub.org/capitol-correspondents-association/)'
+            start_date: '2023-01-17'
+            end_date: present
+            summary: standing committee member
 
 design:
   theme: classic
