@@ -156,7 +156,7 @@ cv:
             end_date: 2020-01
             summary: 'Videographer · [Video playlist](https://www.youtube.com/playlist?list=PLaXjVGiQcSQW0wc2e6YUeLZsxsmPMopas)'
 
-    Publications:
+    Work and recognition:
       - title: Articles
         entries:
           - title: Idaho Grant Recipients Scrambling for Clarity after Federal Freeze
@@ -206,23 +206,21 @@ cv:
         entries:
           - name: McClure legislative internship
             summary: Reporting appeared in the Bonner County Daily Bee, Coeur d’Alene Press, Idaho County Free Press, Owyhee Avalanche, Power County Press, and Aberdeen Times.
-
-    Media:
-      - name: 'Idaho Matters · [Reporter Roundtable](https://www.boisestatepublicradio.org/show/idaho-matters/2026-04-03/reporter-roundtable-idaho-legislature-hunting)'
-        start_date: 2023-04
-        end_date: 2026-04
-        summary: Boise State Public Radio · panelist
-      - name: '[Candidates for Idaho Superintendent of Public Instruction debate live on KTVB](https://www.youtube.com/watch?v=vr8nKjKmd8E)'
-        date: '2022-10-25'
-        summary: KTVB · debate panelist
-      - name: '[Viewpoint](https://www.ktvb.com/article/news/local/viewpoint/viewpoint-breaking-down-idaho-superintendent-of-public-instruction-debate-critchfield-durst-ybarra/277-8ed457e0-2575-4f97-bd8f-6826577735ee)'
-        date: 2022-05
-        summary: KTVB · debate analyst
-      - name: '[Republican candidates for Idaho superintendent](https://www.youtube.com/watch?v=ThwjlA3APdQ)'
-        date: '2022-04-26'
-        summary: KTVB · debate panelist
-
-    Recognition:
+      - title: Media appearances
+        entries:
+          - name: 'Idaho Matters · [Reporter Roundtable](https://www.boisestatepublicradio.org/show/idaho-matters/2026-04-03/reporter-roundtable-idaho-legislature-hunting)'
+            start_date: 2023-04
+            end_date: 2026-04
+            summary: Boise State Public Radio · panelist
+          - name: '[Candidates for Idaho Superintendent of Public Instruction debate live on KTVB](https://www.youtube.com/watch?v=vr8nKjKmd8E)'
+            date: '2022-10-25'
+            summary: KTVB · debate panelist
+          - name: '[Viewpoint](https://www.ktvb.com/article/news/local/viewpoint/viewpoint-breaking-down-idaho-superintendent-of-public-instruction-debate-critchfield-durst-ybarra/277-8ed457e0-2575-4f97-bd8f-6826577735ee)'
+            date: 2022-05
+            summary: KTVB · debate analyst
+          - name: '[Republican candidates for Idaho superintendent](https://www.youtube.com/watch?v=ThwjlA3APdQ)'
+            date: '2022-04-26'
+            summary: KTVB · debate panelist
       - title: Awards
         entries:
           - name: Best of 2025 Awards

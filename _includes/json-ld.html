@@ -1,6 +1,6 @@
 {%- assign cv = site.data.cv.cv -%}
 {%- assign awards = "" | split: "" -%}
-{%- assign award_group = cv.sections.Recognition | where: "title", "Awards" | first -%}
+{%- assign award_group = cv.sections["Work and recognition"] | where: "title", "Awards" | first -%}
 {%- for award in award_group.entries -%}
   {%- assign label = award.name -%}
   {%- if award.summary -%}{%- unless award.name contains award.summary -%}{%- assign label = label | append: ", " | append: award.summary -%}{%- endunless -%}{%- endif -%}
