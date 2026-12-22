@@ -89,8 +89,24 @@ jobs:
       # with jekyll-seo-tag's taken out (head.html); the 404 page carries none
       - name: Check the structured data
         run: |
-          test "$(grep -o 'application/ld+json' _site/index.html | wc -l)" -eq 1
-          test "$(grep -o 'application/ld+json' _site/404.html | wc -l)" -eq 0
+          bundle exec ruby <<'RUBY'
+          require "json"
+          require "nokogiri"
+
+          selector = 'script[type="application/ld+json"]'
+          profiles = Nokogiri::HTML(File.read("_site/index.html")).css(selector)
+          abort "Expected one profile on the home page" unless profiles.one?
+          abort "Unexpected profile on the 404 page" if Nokogiri::HTML(File.read("_site/404.html")).at_css(selector)
+
+          person = JSON.parse(profiles.first.content).fetch("mainEntity")
+          awards = person.fetch("award")
+          abort "Missing Idaho Press Club award" unless awards.include?("Best of 2025 Awards, Idaho Press Club")
+          abort "Nomination listed as an award" if awards.any? { |label| label.include?("Nomination") }
+          schools = person.fetch("alumniOf").map { |school| school.fetch("name") }
+          ["University of Idaho", "Sandpoint High School"].each do |name|
+            abort "Missing school: #{name}" unless schools.include?(name)
+          end
+          RUBY
       # Every link, image and script on the site's own pages, and each page's
       # link-preview image, must exist in the built site. Addresses on the
       # site's own domain are checked as files here; links to other sites
