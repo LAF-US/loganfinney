@@ -1,13 +1,18 @@
 {%- assign cv = site.data.cv.cv -%}
 {%- assign awards = "" | split: "" -%}
-{%- for award in cv.sections["Honors and Awards"] -%}
+{%- for award in cv.sections.Recognition -%}
   {%- unless award.name contains "Nomination" -%}
     {%- assign label = award.name -%}
     {%- if award.summary -%}{%- unless award.name contains award.summary -%}{%- assign label = label | append: ", " | append: award.summary -%}{%- endunless -%}{%- endif -%}
     {%- assign awards = awards | push: label -%}
   {%- endunless -%}
 {%- endfor -%}
-{%- assign schools = cv.sections.education | where_exp: "school", "school.degree or school.area contains 'Diploma'" -%}
+{%- assign schools = "" | split: "" -%}
+{%- for group in cv.sections.Education -%}{%- for part in group.entries -%}
+  {%- unless part.entries -%}{%- continue -%}{%- endunless -%}
+  {%- assign granted = part.entries | where_exp: "school", "school.degree or school.area contains 'Diploma'" -%}
+  {%- assign schools = schools | concat: granted -%}
+{%- endfor -%}{%- endfor -%}
 {%- capture json %}
       {
         "@context": "https://schema.org",
