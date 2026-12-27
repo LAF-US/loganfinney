@@ -1,3 +1,3 @@
-# loganfinney.com
+# https://loganfinney.com
 
-© 2026 Logan Finney. All rights reserved.
+© 2018-2027 Logan Finney. All rights reserved.
