@@ -1,8 +1,12 @@
 name: Update README copyright year
 
 on:
+  schedule:
+    - cron: "0 0 1 1 *"
   workflow_run:
-    workflows: ["Build and publish the site"]
+    workflows:
+      - Deploy Jekyll with GitHub Pages dependencies preinstalled
+      - Build and publish the site
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -36,14 +40,14 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
 
-            matches="$(grep -c '© 2018-[0-9]\{4\}' README.md || true)"
+            matches="$(grep -o '© 2018-[0-9]\{4\}' README.md | wc -l | tr -d '[:space:]' || true)"
             if [[ "$matches" != "1" ]]; then
               echo "Expected exactly one copyright range in README.md; found ${matches:-0}"
               exit 1
             fi
 
             existing_year="$(sed -n -E 's/.*© 2018-([0-9]{4}).*/\1/p' README.md)"
-            if (( 10#${existing_year} >= 10#${year} )); then
+            if [[ "$existing_year" == "$year" || "$existing_year" > "$year" ]]; then
               echo "README copyright year is already current or ahead"
               exit 0
             fi
