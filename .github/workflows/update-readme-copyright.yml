@@ -33,8 +33,9 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
 
-            if ! grep -q '© 2018-[0-9]\{4\}' README.md; then
-              echo "Expected copyright range not found in README.md"
+            matches="$(grep -c '© 2018-[0-9]\{4\}' README.md || true)"
+            if [[ "$matches" != "1" ]]; then
+              echo "Expected exactly one copyright range in README.md; found ${matches:-0}"
               exit 1
             fi
 
