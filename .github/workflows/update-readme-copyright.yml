@@ -46,7 +46,9 @@ jobs:
 
             sed -i -E "s/(© 2018-)[0-9]{4}/\1${year}/" README.md
             git add README.md
-            git diff --cached --quiet && exit 0
+            if git diff --cached --quiet; then
+              exit 0
+            fi
             git commit -m "Update README copyright year"
 
             if git push origin HEAD:main; then
