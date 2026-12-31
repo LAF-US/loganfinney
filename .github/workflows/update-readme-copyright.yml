@@ -8,12 +8,16 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: readme-copyright-year
+  cancel-in-progress: false
+
 jobs:
   update-copyright:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           ref: main
 
@@ -27,7 +31,13 @@ jobs:
             exit 1
           fi
 
-          sed -i -E "s/(© 2018-)[0-9]{4}/\\1${year}/" README.md
+          existing_year="$(sed -n -E 's/.*© 2018-([0-9]{4}).*/\1/p' README.md)"
+          if (( 10#${existing_year} >= 10#${year} )); then
+            echo "README copyright year is already current or ahead"
+            exit 0
+          fi
+
+          sed -i -E "s/(© 2018-)[0-9]{4}/\1${year}/" README.md
 
       - name: Commit copyright year
         shell: bash
