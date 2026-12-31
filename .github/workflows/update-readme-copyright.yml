@@ -1,8 +1,10 @@
 name: Update README copyright year
 
 on:
-  schedule:
-    - cron: "0 0 1 1 *"
+  workflow_run:
+    workflows: ["Build and publish the site"]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -14,6 +16,7 @@ concurrency:
 
 jobs:
   update-copyright:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
