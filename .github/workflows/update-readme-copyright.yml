@@ -1,0 +1,71 @@
+name: Update README copyright year
+
+on:
+  schedule:
+    - cron: "0 0 1 1 *"
+  workflow_run:
+    workflows:
+      - Deploy Jekyll with GitHub Pages dependencies preinstalled
+      - Build and publish the site
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: readme-copyright-year
+  cancel-in-progress: false
+
+jobs:
+  update-copyright:
+    if: ${{ github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.head_repository.full_name == github.repository) }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+
+      - name: Commit copyright year
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          year="$(date -u +%Y)"
+
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+
+            matches="$(grep -o '© 2018-[0-9]\{4\}' README.md | wc -l | tr -d '[:space:]' || true)"
+            if [[ "$matches" != "1" ]]; then
+              echo "Expected exactly one copyright range in README.md; found ${matches:-0}"
+              exit 1
+            fi
+
+            existing_year="$(sed -n -E 's/.*© 2018-([0-9]{4}).*/\1/p' README.md)"
+            if [[ "$existing_year" == "$year" || "$existing_year" > "$year" ]]; then
+              echo "README copyright year is already current or ahead"
+              exit 0
+            fi
+
+            sed -i -E "s/(© 2018-)[0-9]{4}/\1${year}/" README.md
+            git add README.md
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+            git commit -m "Update README copyright year"
+
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+
+            echo "Push failed on attempt ${attempt}; retrying against the latest main"
+          done
+
+          echo "Could not push the copyright update after three attempts"
+          exit 1
